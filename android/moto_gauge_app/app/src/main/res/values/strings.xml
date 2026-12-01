@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="garage_access_desc">Lets Moto Gauge open the myQ app and press your garage door button when you ask for it from the motorcycle gauge. It reads the screen only while doing that, and only in myQ.</string>
+</resources>

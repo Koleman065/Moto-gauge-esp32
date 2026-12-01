@@ -1,0 +1,24 @@
+# ESP-IDF
+build/
+managed_components/
+sdkconfig.old
+*.bak
+*.bak_*
+
+# Android / Gradle
+.gradle/
+.idea/
+.cxx/
+.kotlin/
+local.properties
+*.iml
+**/app/build/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
